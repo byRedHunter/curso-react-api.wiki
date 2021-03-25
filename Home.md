@@ -35,3 +35,8 @@
 	</section>
 	{/* section personajes */}
 </div>
+
+--- filtrar personajes
+const filteredUsers = characters.filter((user) =>
+    user.name.toLowerCase().includes(search.toLowerCase()
+)
